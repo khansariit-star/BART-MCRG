@@ -1,0 +1,194 @@
+{
+  "selected": {
+    "config": {
+      "neutral": 0.35,
+      "fluency": 0.25,
+      "semantic": 0.4,
+      "semantic_floor": 0.65
+    },
+    "validation": {
+      "STA": 0.9453125,
+      "SIM": 0.8463047508848831,
+      "FL": 0.8359375,
+      "Joint": 0.6663758479990065
+    }
+  },
+  "trials": [
+    {
+      "config": {
+        "neutral": 0.35,
+        "fluency": 0.25,
+        "semantic": 0.4,
+        "semantic_floor": 0.5
+      },
+      "validation": {
+        "STA": 0.953125,
+        "SIM": 0.8384761762572452,
+        "FL": 0.8359375,
+        "Joint": 0.6638742084614933
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.35,
+        "fluency": 0.25,
+        "semantic": 0.4,
+        "semantic_floor": 0.65
+      },
+      "validation": {
+        "STA": 0.9453125,
+        "SIM": 0.8463047508848831,
+        "FL": 0.8359375,
+        "Joint": 0.6663758479990065
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.5,
+        "fluency": 0.25,
+        "semantic": 0.25,
+        "semantic_floor": 0.5
+      },
+      "validation": {
+        "STA": 0.953125,
+        "SIM": 0.8327994112623855,
+        "FL": 0.828125,
+        "Joint": 0.652570391073823
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.5,
+        "fluency": 0.25,
+        "semantic": 0.25,
+        "semantic_floor": 0.65
+      },
+      "validation": {
+        "STA": 0.9453125,
+        "SIM": 0.8424568072659895,
+        "FL": 0.828125,
+        "Joint": 0.6569008519873023
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.25,
+        "fluency": 0.5,
+        "semantic": 0.25,
+        "semantic_floor": 0.5
+      },
+      "validation": {
+        "STA": 0.953125,
+        "SIM": 0.8310621682321653,
+        "FL": 0.8359375,
+        "Joint": 0.6572061385959387
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.25,
+        "fluency": 0.5,
+        "semantic": 0.25,
+        "semantic_floor": 0.65
+      },
+      "validation": {
+        "STA": 0.9375,
+        "SIM": 0.8399006313411519,
+        "FL": 0.8359375,
+        "Joint": 0.6547317253425717
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.25,
+        "fluency": 0.25,
+        "semantic": 0.5,
+        "semantic_floor": 0.5
+      },
+      "validation": {
+        "STA": 0.9453125,
+        "SIM": 0.8444674302591011,
+        "FL": 0.8359375,
+        "Joint": 0.6619969690218568
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.25,
+        "fluency": 0.25,
+        "semantic": 0.5,
+        "semantic_floor": 0.65
+      },
+      "validation": {
+        "STA": 0.9296875,
+        "SIM": 0.8478561275405809,
+        "FL": 0.828125,
+        "Joint": 0.6536272442899644
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.4,
+        "fluency": 0.4,
+        "semantic": 0.2,
+        "semantic_floor": 0.5
+      },
+      "validation": {
+        "STA": 0.9609375,
+        "SIM": 0.8256508944323286,
+        "FL": 0.828125,
+        "Joint": 0.6526718158274889
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.4,
+        "fluency": 0.4,
+        "semantic": 0.2,
+        "semantic_floor": 0.65
+      },
+      "validation": {
+        "STA": 0.9375,
+        "SIM": 0.8377822436159477,
+        "FL": 0.828125,
+        "Joint": 0.6462286286987364
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.2,
+        "fluency": 0.4,
+        "semantic": 0.4,
+        "semantic_floor": 0.5
+      },
+      "validation": {
+        "STA": 0.9453125,
+        "SIM": 0.8384621617151424,
+        "FL": 0.8359375,
+        "Joint": 0.6560621191747487
+      }
+    },
+    {
+      "config": {
+        "neutral": 0.2,
+        "fluency": 0.4,
+        "semantic": 0.4,
+        "semantic_floor": 0.65
+      },
+      "validation": {
+        "STA": 0.9296875,
+        "SIM": 0.847300624824129,
+        "FL": 0.8359375,
+        "Joint": 0.6535877059213817
+      }
+    }
+  ],
+  "baseline": {
+    "STA": 0.9296875,
+    "SIM": 0.8200753490673378,
+    "FL": 0.7890625,
+    "Joint": 0.593918360536918
+  },
+  "tuning_sources": 128,
+  "test_used_for_tuning": false
+}

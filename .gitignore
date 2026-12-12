@@ -1,0 +1,6 @@
+models/
+__pycache__/
+.venv/
+.env
+*.pt
+*.safetensors

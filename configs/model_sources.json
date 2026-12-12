@@ -1,0 +1,18 @@
+{
+  "selector_toxicity": {
+    "repo": "unitary/toxic-bert",
+    "revision": "4d6c22e74ba2fdd26bc4f7238f50766b045a0d94"
+  },
+  "selector_fluency": {
+    "repo": "textattack/roberta-base-CoLA",
+    "revision": "3ccf3a400f2fa75ff257eac171047603ffbe84f1"
+  },
+  "selector_semantic": {
+    "repo": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "grammar": {
+    "repo": "vennify/t5-base-grammar-correction",
+    "revision": "9e4a09d21dca1072a69302df9261289d03c3ed78"
+  }
+}

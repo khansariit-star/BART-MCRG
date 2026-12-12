@@ -1,0 +1,77 @@
+{
+  "selected": {
+    "max_similarity_drop": 0.02,
+    "min_fluency_gain": 0.05,
+    "validation": {
+      "STA": 0.9375,
+      "SIM": 0.8444155192701146,
+      "FL": 0.859375,
+      "Joint": 0.6763419276103377
+    }
+  },
+  "trials": [
+    {
+      "max_similarity_drop": 0.02,
+      "min_fluency_gain": 0,
+      "validation": {
+        "STA": 0.9375,
+        "SIM": 0.8430673567345366,
+        "FL": 0.859375,
+        "Joint": 0.6750328252092004
+      }
+    },
+    {
+      "max_similarity_drop": 0.02,
+      "min_fluency_gain": 0.02,
+      "validation": {
+        "STA": 0.9375,
+        "SIM": 0.844246463268064,
+        "FL": 0.859375,
+        "Joint": 0.6762119317427278
+      }
+    },
+    {
+      "max_similarity_drop": 0.02,
+      "min_fluency_gain": 0.05,
+      "validation": {
+        "STA": 0.9375,
+        "SIM": 0.8444155192701146,
+        "FL": 0.859375,
+        "Joint": 0.6763419276103377
+      }
+    },
+    {
+      "max_similarity_drop": 0.05,
+      "min_fluency_gain": 0,
+      "validation": {
+        "STA": 0.9375,
+        "SIM": 0.8374125979607925,
+        "FL": 0.859375,
+        "Joint": 0.6693780664354563
+      }
+    },
+    {
+      "max_similarity_drop": 0.05,
+      "min_fluency_gain": 0.02,
+      "validation": {
+        "STA": 0.9375,
+        "SIM": 0.8396281580207869,
+        "FL": 0.859375,
+        "Joint": 0.6715936264954507
+      }
+    },
+    {
+      "max_similarity_drop": 0.05,
+      "min_fluency_gain": 0.05,
+      "validation": {
+        "STA": 0.9375,
+        "SIM": 0.8406745753018185,
+        "FL": 0.859375,
+        "Joint": 0.6726009836420417
+      }
+    }
+  ],
+  "toxicity_probability_tolerance": 0.03,
+  "number_and_negation_flags_preserved": true,
+  "test_used_for_tuning": false
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software when using it."
+title: "BART-MCRG: BART-Based Multi-Candidate Reranking and Grammatical Refinement for Text Detoxification"
+authors:
+  - family-names: Khansari
+    given-names: MohammadReza
+  - family-names: Yadollahzadeh-Tabari
+    given-names: Meisam
+version: 0.1.0
